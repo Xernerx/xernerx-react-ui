@@ -1,0 +1,84 @@
+{
+	"name": "@xernerx/react-ui",
+	"publishConfig": {
+		"access": "public"
+	},
+	"version": "0.1.0",
+	"type": "module",
+	"description": "Atomic React 19 UI primitives for the Xernerx Design System (Button, Input, Selector, Modal, Confirm, Toggle, Check, Tabs, Tooltip, Badge, Card, and more)",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"homepage": "https://www.xernerx.com",
+	"files": [
+		"src",
+		"dist"
+	],
+	"sideEffects": [
+		"./dist/styles.css"
+	],
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			}
+		},
+		"./styles.css": "./dist/styles.css"
+	},
+	"scripts": {
+		"build": "tsup",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"check:exports": "attw --pack --entrypoints . --profile esm-only",
+		"docs": "typedoc",
+		"format": "prettier --write .",
+		"commit": "prettier --write . && pnpm exec changeset",
+		"ship": "changeset version && pnpm run build && git add . && git commit -m \"chore: release\" && changeset tag && git push --follow-tags"
+	},
+	"keywords": [
+		"xernerx",
+		"react",
+		"ui",
+		"primitives",
+		"tailwindcss",
+		"design-system"
+	],
+	"author": "Xernerx Studios",
+	"license": "Apache-2.0",
+	"packageManager": "pnpm@12.30.1",
+	"engines": {
+		"node": ">=24"
+	},
+	"dependencies": {
+		"@xernerx/react-providers": "^0.1.0",
+		"framer-motion": "^14.14.0"
+	},
+	"peerDependencies": {
+		"lucide-react": ">=0.500.0",
+		"react": ">=19",
+		"react-dom": ">=19"
+	},
+	"devDependencies": {
+		"@arethetypeswrong/cli": "^0.18.2",
+		"@changesets/cli": "^3.0.3",
+		"@testing-library/jest-dom": "^6.6.3",
+		"@testing-library/react": "^16.3.0",
+		"@types/node": "^24",
+		"@types/react": "^19.1.6",
+		"@types/react-dom": "^19.1.5",
+		"jsdom": "^26.1.0",
+		"lucide-react": "^0.511.0",
+		"prettier": "^3.10.1",
+		"react": "^19.1.0",
+		"react-dom": "^19.1.0",
+		"tsup": "^8.5.1",
+		"typedoc": "^0.28.20",
+		"typescript": "^5.8.3",
+		"vitest": "^3.2.4"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Xernerx/xernerx-react-ui.git"
+	}
+}
