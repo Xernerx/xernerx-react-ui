@@ -5,7 +5,7 @@
 	},
 	"version": "0.1.0",
 	"type": "module",
-	"description": "Atomic React 19 UI primitives for the Xernerx Design System (Button, Input, Selector, Modal, Confirm, Toggle, Check, Tabs, Tooltip, Badge, Card, and more)",
+	"description": "Atomic React 19 UI primitives for the Xernerx Design System (Button, Input, Selector, Slider, Toggle, Badge, Tooltip, Divider, Card, Heading, Spinner, Kbd, Table)",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
 	"types": "./dist/index.d.ts",
